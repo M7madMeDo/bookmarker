@@ -25,3 +25,7 @@ This project allows users to save, organize, search, and delete bookmarks easily
 - SweetAlert2 (for alerts)
 - Font Awesome (icons)
 
+---
+# project site
+- bookmark-medo.netlify.app
+
